@@ -29,7 +29,7 @@
       "source": "mattpocock/skills",
       "sourceType": "github",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
-      "computedHash": "29ca53865366196cd83d51e6f960ba2abc7a8ec57328a8495bd4a55cbeddb200"
+      "computedHash": "6dbd300c37a2af209be0a30d415153d9a22aedd196766b73652bc044f667353b"
     },
     "git-guardrails-claude-code": {
       "source": "mattpocock/skills",
@@ -89,7 +89,7 @@
       "source": "mattpocock/skills",
       "sourceType": "github",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "computedHash": "50d6c45174f56a4323b24978f36fcc9169fae0b3abb026587bf636e468c4954c"
+      "computedHash": "7f4b7ef88fab391fdc2c1fb51bf2f779480d7ccb7631f2b47685f0bf1bf60ee2"
     },
     "tdd": {
       "source": "mattpocock/skills",
