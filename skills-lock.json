@@ -11,7 +11,7 @@
       "source": "mattpocock/skills",
       "sourceType": "github",
       "skillPath": "skills/engineering/code-review/SKILL.md",
-      "computedHash": "c2745e2be960b82b9fddd82cf45265f42431e7b045c403f297b25f0f311e9210"
+      "computedHash": "e32ce26a240e92feab8e5fd84df0f8f332a56edeba3b501cc7118ecf63d127bc"
     },
     "codebase-design": {
       "source": "mattpocock/skills",
@@ -89,7 +89,7 @@
       "source": "mattpocock/skills",
       "sourceType": "github",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "computedHash": "7f4b7ef88fab391fdc2c1fb51bf2f779480d7ccb7631f2b47685f0bf1bf60ee2"
+      "computedHash": "daa275680ba036840c14afecda2cc7676e149030d0789d1531ae43e0c8871f67"
     },
     "tdd": {
       "source": "mattpocock/skills",
@@ -125,7 +125,7 @@
       "source": "mattpocock/skills",
       "sourceType": "github",
       "skillPath": "skills/engineering/wizard/SKILL.md",
-      "computedHash": "49298bed80e7f722b071ad5d64798c75eb705bbbe0635b9bbffd08cd6fb81647"
+      "computedHash": "786e27c1cda70b41805c8504b5e453981c98708234463673f0b01cf900f91fa9"
     },
     "workers-best-practices": {
       "source": "cloudflare/skills",
